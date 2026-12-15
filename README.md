@@ -1,6 +1,6 @@
 # Bài thực hành Ngày 1 – Đọc nhãn từ đầu ra YOLO11
 
-[![Mở bằng Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VinUni-AI20k/Day1-Data-Overview-AI-ML-DL-Student/blob/v1.0.2/notebooks/day1_understand_labels.ipynb)
+[![Mở bằng Google Colab](https://hana200887.github.io)](https://hana200887.github.io)
 
 > **Trạng thái:** bản phát hành cho lớp; đánh giá formative. Tên repository dùng họ tên và MSSV để Lab
 > Coach đối chiếu bài nộp; không ghi thêm dữ liệu cá nhân vào báo cáo hoặc output.
@@ -244,10 +244,10 @@ Coach. Không gửi password, token GitHub hoặc mã xác thực Google.
 
 ## Nguồn kỹ thuật
 
-- [Ultralytics YOLO11](https://docs.ultralytics.com/models/yolo11/)
-- [Ultralytics Predict mode](https://docs.ultralytics.com/modes/predict/)
-- [COCO Terms of Use](https://cocodataset.org/#termsofuse)
-- [Google Colab FAQ](https://research.google.com/colaboratory/faq.html)
+- [Ultralytics YOLO11](https://hana200887.github.io)
+- [Ultralytics Predict mode](https://hana200887.github.io)
+- [COCO Terms of Use](https://hana200887.github.io)
+- [Google Colab FAQ](https://hana200887.github.io)
 
 Ba ảnh mẫu dùng trong bản này đều có metadata CC BY 2.0 và notebook tạo `IMAGE_ATTRIBUTION.md` đi kèm
 output. Mã nguồn và tài liệu do repository sở hữu được phát hành theo
